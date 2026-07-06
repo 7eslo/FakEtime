@@ -1,0 +1,9 @@
+Package: com.7eslo.fakedate
+Name: FakeDate
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: Fake system date to 2026-07-07 (tomorrow) for iOS 16.5.1 rootless
+Maintainer: Eslam Waleed
+Author: Eslam Waleed
+Section: Tweaks
+Depends: mobilesubstrate
